@@ -1,0 +1,2 @@
+selenium
+browserstack-local
